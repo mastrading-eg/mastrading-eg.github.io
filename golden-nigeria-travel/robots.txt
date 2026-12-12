@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mastrading-eg.github.io/golden-nigeria-travel/sitemap.xml
