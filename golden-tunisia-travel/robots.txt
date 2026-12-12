@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mastrading-eg.github.io/golden-tunisia-travel/sitemap.xml
